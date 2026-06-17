@@ -1,0 +1,54 @@
+#p2{
+    color: brown;
+}
+
+h1{
+  color: violet;
+}
+
+.btn{
+  color: orange;
+  height: 60px;
+  width: 80px;
+}
+
+table , th , td{
+  border: 2px solid black;
+  border-collapse: collapse;
+
+  margin: 50px;
+  padding: 5px 10px 50px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+  Knowledge Transfer
+
+  code readability     
+
+  car 
+
+  int seats = 4 ;  -- camelCase  ,   senderAccountNumber
+
+  int airbags = 2 ;                  recieverAccountNumber
+
+  int speed = 2000 ; 
+
+*/
