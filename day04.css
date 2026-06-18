@@ -19,7 +19,29 @@ table , th , td{
   margin: 50px;
   padding: 5px 10px 50px;
 
+  /* margin-top: 20px;
+  margin-left: 30px;
+  margin-right: 22px;
+  margin-bottom: 11px;
+
+  margin: 22px 32px 5px 44px; */
+
 }
+
+
+/* 
+--- margin / padding rule ----
+
+1 value    -----   all sides 
+
+2 values   -----   1st top-bottom   , 2nd right-left
+
+3 values   -----   1st top ,  2nd right-left  ,  3rd bottom
+
+4 values   -----   1st top , 2nd right , 3rd bottom , 4th left
+
+
+*/
 
 
 
