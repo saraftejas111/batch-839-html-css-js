@@ -177,8 +177,6 @@ for (let v of fruits) {
   }
 }
 
-
-
 let num3 = 10;
 
 while (num3 > 0) {
@@ -188,14 +186,13 @@ while (num3 > 0) {
 
 // solve count the digit program , & logical programs to understand loops
 
-let digit = 32145 ;
-let count = 0 ; 
+let digit = 32145;
+let count = 0;
 
-while (digit > 0){
+while (digit > 0) {
+  count++;
 
-     count ++ ; 
-
-     digit = Math.floor(digit /= 10) ; 
+  digit = Math.floor((digit /= 10));
 }
 
-console.log(count)
+console.log(count);
